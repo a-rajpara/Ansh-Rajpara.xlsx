@@ -436,23 +436,21 @@ addEventListener('keydown',e=>{if(!L.classList.contains('show'))return;if(e.key=
 // greeting
 const g=['Hi there!','Hello!','Hola!','Kem cho!','Jai shree krishna!'];let gi=0;setInterval(()=>{const e=$('#greet');e.style.opacity=0;setTimeout(()=>{gi=(gi+1)%5;e.textContent=g[gi];e.style.opacity=1},400)},2400);
 const A={her:"Hi! Here's me, in the order I'd tell it over a cup of something warm. Facts first, personality sprinkled throughout.",fam:"Namaste, and thank you for taking the time. This page is a transparent, plain-spoken introduction: who I am, where I come from and where my life stands today."};
-
 function aud(k) {
   $('#aud').textContent = A[k];
 
-  $$('.toggle button').forEach(b =>
-    b.classList.toggle('on', b.dataset.k === k)
-  );
+  $$('.toggle button').forEach(b => {
+    b.classList.toggle('on', b.dataset.k === k);
+  });
 
   document.body.classList.toggle('family-mode', k === 'fam');
 
+  $('#family-view').style.display = k === 'fam' ? 'block' : 'none';
+
   $('.cue').style.display = k === 'fam' ? 'none' : '';
 
-  if (k === 'her') {
-    layout();
-  }
+  if (k === 'her') layout();
 }
-
 $$('.toggle button').forEach(b=>b.onclick=()=>aud(b.dataset.k));aud('her');
 $$('.fact').forEach(c=>c.onclick=()=>c.classList.toggle('flip'));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.querySelector('#sl'))walk();if(e.target.querySelector('#planbtn'))plan()}}),{threshold:.15});$$('.reveal').forEach(s=>io.observe(s));
