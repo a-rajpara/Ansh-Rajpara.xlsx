@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Caveat:wght@600;700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Kapakana:wght@300..400&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#F7F0E3;--card:#FFFDF8;--ink:#1B2A41;--muted:#5C6678;--saff:#F2B134;--maple:#C8453A;--sky:#CFE3EA;--sage:#CFE5D3}
+:root{--paper:#F7F0E3;--card:#FFFDF8;--ink:#1B2A41;--muted:#5C6678;--saff:#D9A6AC;--maple:#C8453A;--sky:#CFE3EA;--sage:#CFE5D3}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;color:var(--ink);font-family:'Figtree',system-ui,sans-serif;line-height:1.65;font-size:17px;position:relative;overflow-x:hidden; 
 background-color: #FFFEFC;
@@ -22,11 +22,7 @@ background-image:
     #F3E8D2 100%);
 background-attachment: fixed;
 h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1;margin:0 0 .4em;font-weight:800}
-h1{font-size:clamp(3rem,11vw,6rem);letter-spacing:-.03em}
-.hero h1 .mark {
-  background: linear-gradient(to top, #f5df78 35%, transparent 35%);
-  padding: 0 8px;
-}
+.hero h1 .mark {  background: linear-gradient(to top, #B46B75 15%, transparent 15%);  padding: 0 8px;}
 h2{font-size:clamp(1.8rem,5vw,2.5rem);letter-spacing:-.02em}
 h2::after{content:"";display:block;width:64px;height:7px;background:var(--saff);border:2px solid var(--ink);border-radius:6px;margin-top:10px}
 main{counter-reset:s}
@@ -64,7 +60,7 @@ section{padding:64px 0 8px}
 .tl button b{display:block;font-family:'Bricolage Grotesque';font-weight:800}.tl button span{font-size:.82rem;color:var(--muted)}
 .tl button.on{background:var(--saff);transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}.tl button.on span{color:var(--ink)}
 #tlbox{min-height:110px}
-.bar{height:14px;background:var(--card);border:2px solid var(--ink);border-radius:9px;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--maple),var(--maple) 8px,#D9645A 8px,#D9645A 16px);transition:width 1s ease}
+.bar{height:14px;background:var(--card);border:2px solid var(--ink);border-radius:9px;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,    #581F32 0%,    #873C50 50%,    #B46B75 100%);  transition:width 1s ease;}
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:16px 0}
 .day{background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:8px 2px 10px;font:inherit;cursor:pointer;text-align:center;box-shadow:3px 3px 0 var(--ink);transition:.15s;position:relative;color:var(--ink)}
 .day b{font-family:'Bricolage Grotesque';display:block;font-size:.95rem}
@@ -105,15 +101,7 @@ footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-s
 #lb small{color:#bbb;margin-top:10px}
 @media(max-width:720px){body{font-size:16px}.week{gap:4px}.day b{font-size:.78rem}.mini{margin:6px 3px 4px}.btn{padding:10px 16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.hero h1 {
-  font-family: 'Kapakana', cursive;
-  font-weight: 400;
-  font-style: normal;
-  font-size: clamp(4rem, 10vw, 8rem);
-  line-height: 1.1;
-  letter-spacing: 0;
-  white-space: nowrap;
-}
+.hero h1 {  font-family: 'Kapakana', cursive;font-weight: 400;  font-style: normal;  font-size: clamp(4.5rem, 12vw, 9rem);  line-height: 1.1;  letter-spacing: 0;  white-space: nowrap;}
 </style></head><body>
 <div id="float" aria-hidden="false"></div>
 <div id="lb" role="dialog" aria-label="Photo viewer"><button class="x" aria-label="Close">&times;</button><button class="p" aria-label="Previous">&#8249;</button><img alt="Ansh"><button class="n" aria-label="Next">&#8250;</button><small id="lbc"></small></div>
@@ -136,7 +124,7 @@ footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-s
   <button class="card fact"><small>Current Residence</small><b>London, Ontario</b><span class="front-hint">tap here</span><span class="back">A home away from home since 2019.</span></button>
   <button class="card fact"><small>Status in Canada</small><b>Permanent Resident</b><span class="front-hint">tap here</span><span class="back">One application, countless plot twists, and a whole lot of patience.</span></button>
   <button class="card fact"><small>Blood Group</small><b>B+</b><span class="front-hint">tap here</span><span class="back">Also my life motto.</span></button> 
-  <button class="card fact"><small>Height</small><b>6'01"</b><span class="front-hint">tap here</span><span class="back">Aisle seat? Non-negotiable.</span></button>
+  <button class="card fact"><small>Height</small><b>6'1"</b><span class="front-hint">tap here</span><span class="back">Aisle seat? Non-negotiable.</span></button>
   <button class="card fact"><small>Religion/Caste</small><b>Hindu/Leva Patel</b><span class="front-hint">tap here</span><span class="back">Garba skills: Beginner. Looking for a patient instructor.</span></button>
  </div>
 </section>
@@ -153,7 +141,7 @@ footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-s
  <div class="bar"><i id="tlbar"></i></div>
 </section>
 
-<section class="reveal"><h2>Pre-planned week-lol no!</h2>
+<section class="reveal"><h2>Pre planned week—lol no!</h2>
  <p>I'm a spontaneous person — I like having plans, just not necessarily knowing what they are in advance.</p>
  <p>Weekdays are usually 9 to 5 at work, with evenings reserved for meal prep, light chores, unwinding and, of course, you.</p>
  <p>Weekends? That's when things get interesting. Travel, catching up with friends, exploring new places, or simply seeing where the mood takes me. I like leaving room for a little spontaneity.</p>
@@ -196,11 +184,7 @@ footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-s
 
 <section class="contact-section">
   <h2>Let's get in touch</h2>
-  <p>
-    Curious about anything? Feel free to ask me or have your
-    family reach out. I'd be happy to answer personally.
-    No question is too small!
-  </p>
+  <p>Prefer talking first? I'm happy to start with a simple conversation.</p>
 
   <div class="contact-cards">
 
