@@ -103,6 +103,90 @@ footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-s
 @media(max-width:720px){body{font-size:16px}.week{gap:4px}.day b{font-size:.78rem}.mini{margin:6px 3px 4px}.btn{padding:10px 16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .hero h1 {  font-family: 'Kapakana', cursive;font-weight: 400;  font-style: normal;  font-size: clamp(4.5rem, 12vw, 9rem);  line-height: 1.1;  letter-spacing: 0;  white-space: nowrap;}
+
+/* Family biodata PDF */
+#family-view {
+  display: none;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.family-heading {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.family-heading p {
+  color: var(--muted);
+}
+
+.pdf-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.pdf-actions a {
+  text-decoration: none;
+}
+
+.pdf-container {
+  width: 100%;
+  height: 850px;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.pdf-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.pdf-note {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 15px;
+}
+
+/* Family reading mode */
+body.family-mode #family-view {
+  display: block;
+}
+
+body.family-mode main > section.reveal,
+body.family-mode main > section.contact-section,
+body.family-mode main > footer {
+  display: none !important;
+}
+
+body.family-mode #float {
+  display: none !important;
+}
+
+@media(max-width: 700px) {
+  #family-view {
+    padding: 12px;
+    margin: 20px auto;
+  }
+
+  .pdf-container {
+    height: 70vh;
+    min-height: 480px;
+  }
+
+  .pdf-actions a {
+    flex: 1;
+    text-align: center;
+  }
+}
+
 </style></head><body>
 <div id="float" aria-hidden="false"></div>
 <div id="lb" role="dialog" aria-label="Photo viewer"><button class="x" aria-label="Close">&times;</button><button class="p" aria-label="Previous">&#8249;</button><img alt="Ansh"><button class="n" aria-label="Next">&#8250;</button><small id="lbc"></small></div>
@@ -114,6 +198,39 @@ footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-s
  <div class="toggle" role="group" aria-label="Reader"><button class="on" data-k="her">I'm reading for myself</button><button data-k="fam">I'm reading as family</button></div>
  <div class="note" id="aud"></div>
  <div class="cue">scroll down, to know more &#8595;</div>
+</section>
+
+<section id="family-view" aria-label="Family biodata">
+  <div class="family-heading">
+    <h2>My Biodata</h2>
+    <p>A formal introduction for you and your family.</p>
+  </div>
+
+  <div class="pdf-actions">
+    <a class="btn" href="documents/Ansh%20Rajpara.pdf" download>
+      &#8595; Download Biodata
+    </a>
+
+    <a class="btn alt"
+       href="documents/Ansh%20Rajpara.pdf"
+       target="_blank" rel="noopener">
+      Open PDF &#8599;
+    </a>
+  </div>
+
+  <div class="pdf-container">
+    <iframe
+      src="documents/Ansh%20Rajpara.pdf#toolbar=1&navpanes=0"
+      title="Ansh Rajpara Biodata">
+    </iframe>
+  </div>
+
+  <p class="pdf-note">
+    Having trouble viewing the document?
+    <a href="documents/Ansh%20Rajpara.pdf" target="_blank">
+      Open it in a new tab.
+    </a>
+  </p>
 </section>
 
 <section class="reveal"><h2>Key Details</h2><p class="hand" style="font-size:1.35rem;color:var(--muted)">Click any card, each has a small footnote.</p>
@@ -296,7 +413,7 @@ const PHOTOS=[{"s": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkG
 const EMAIL="arajpara7@gmail.com";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 // photos
-const fl=$('#float'),secs=$$('main > section');
+const fl=$('#float'),secs=$$('main > section:not(#family-view)');
 const figs=PHOTOS.map((p,i)=>{const f=document.createElement('figure');f.className='pol';f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label','Open photo '+(i+1));f.innerHTML='<img alt="Photo of Ansh" loading="eager">';f.firstChild.src=p.s;f.dataset.i=i;f.style.setProperty('--rot',((i%2?1:-1)*(1.5+i%3))+'deg');f.onclick=()=>lb(i);f.onkeydown=e=>{if(e.key==='Enter')lb(i)};return f});
 let wide=false,geo=[];
 function layout(){const cw=document.documentElement.clientWidth;wide=cw>=1180;$$('.spacer').forEach(s=>s.remove());geo=[];
@@ -319,7 +436,23 @@ addEventListener('keydown',e=>{if(!L.classList.contains('show'))return;if(e.key=
 // greeting
 const g=['Hi there!','Hello!','Hola!','Kem cho!','Jai shree krishna!'];let gi=0;setInterval(()=>{const e=$('#greet');e.style.opacity=0;setTimeout(()=>{gi=(gi+1)%5;e.textContent=g[gi];e.style.opacity=1},400)},2400);
 const A={her:"Hi! Here's me, in the order I'd tell it over a cup of something warm. Facts first, personality sprinkled throughout.",fam:"Namaste, and thank you for taking the time. This page is a transparent, plain-spoken introduction: who I am, where I come from and where my life stands today."};
-function aud(k){$('#aud').textContent=A[k];$$('.toggle button').forEach(b=>b.classList.toggle('on',b.dataset.k===k))}
+
+function aud(k) {
+  $('#aud').textContent = A[k];
+
+  $$('.toggle button').forEach(b =>
+    b.classList.toggle('on', b.dataset.k === k)
+  );
+
+  document.body.classList.toggle('family-mode', k === 'fam');
+
+  $('.cue').style.display = k === 'fam' ? 'none' : '';
+
+  if (k === 'her') {
+    layout();
+  }
+}
+
 $$('.toggle button').forEach(b=>b.onclick=()=>aud(b.dataset.k));aud('her');
 $$('.fact').forEach(c=>c.onclick=()=>c.classList.toggle('flip'));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.querySelector('#sl'))walk();if(e.target.querySelector('#planbtn'))plan()}}),{threshold:.15});$$('.reveal').forEach(s=>io.observe(s));
