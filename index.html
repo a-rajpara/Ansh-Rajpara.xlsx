@@ -222,7 +222,7 @@ body.family-mode #family-view {
   <button data-i="1"><b>Seneca College</b><span>2020</span></button>
   <button data-i="2"><b>PwC Canada LLP</b><span>2021-23</span></button>
   <button data-i="3"><b>Canada Life</b><span>2023-24</span></button>
-  <button data-i="4"><b>Currently</b><span>Pursuing US CPA</span></button>
+  <button data-i="4"><b>Currently</b><span>2025-</span></button>
  </div>
  <div class="card" id="tlbox"></div>
  <div class="bar"><i id="tlbar"></i></div>
@@ -442,7 +442,7 @@ $$('.toggle button').forEach(b=>b.onclick=()=>aud(b.dataset.k));aud('fam');
 $$('.fact').forEach(c=>c.onclick=()=>c.classList.toggle('flip'));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.querySelector('#sl'))walk();if(e.target.querySelector('#planbtn'))plan()}}),{threshold:.15});$$('.reveal').forEach(s=>io.observe(s));
 // timeline
-const T=[["Post-Grad Certificate in Professional Accounting","First year in Canada: chasing dreams, and slowly figuring out what adulthood abroad actually meant."],["Post-Grad Certificate in Fraud Examination and Forensic Accounting","Two semesters, countless Zoom calls, and a college experience from behind a screen."],["Dreams do come true!","Landed at a Big4 as a Tax Compliance Specialist, working on Canadian corporate tax returns. Got to work on files for some pretty big names along the way."],["The second chapter","Worked behind the scenes on policy-level accounting, reconciliations and keeping the numbers in check."],["Career break","Working towards US CPA completion by March 2027."]];
+const T=[["Post-Grad Certificate in Professional Accounting","First year in Canada: chasing dreams, and slowly figuring out what adulthood abroad actually meant."],["Post-Grad Certificate in Fraud Examination and Forensic Accounting","Two semesters, countless Zoom calls, and a college experience from behind a screen."],["Dreams do come true!","Landed at a Big4 as a Tax Compliance Specialist, working on Canadian corporate tax returns. Got to work on files for some pretty big names along the way."],["The second chapter","Worked behind the scenes on policy-level accounting, reconciliations and keeping the numbers in check."],["Career break","Working towards US CPA completion and planning to move back to London, Ontario, by March 2027."]];
 function tl(i){$$('#tl button').forEach((b,j)=>b.classList.toggle('on',j==i));$('#tlbox').innerHTML=`<h3>${T[i][0]}</h3><p style="margin:0">${T[i][1]}</p>`;$('#tlbar').style.width=((i+1)*20)+'%'}
 $$('#tl button').forEach(b=>b.onclick=()=>tl(+b.dataset.i));tl(0);
 // datenights
