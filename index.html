@@ -22,7 +22,8 @@ background-image:
     #F3E8D2 100%);
 background-attachment: fixed;
 h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1;margin:0 0 .4em;font-weight:800}
-.hero h1 .mark {  background: linear-gradient(to top, #B46B75 15%, transparent 15%);  padding: 0 8px;}
+.hero h1 .mark {  position: relative; display: inline-block; background: none;  padding: 0 8px;}
+.hero h1 .mark::after { content: "";  position: absolute;  left: 8px;  right: 8px;  bottom: 0.3em;  height: 5px;  background: #B46B75;  z-index: -1;}
 h2{font-size:clamp(1.8rem,5vw,2.5rem);letter-spacing:-.02em}
 h2::after{content:"";display:block;width:64px;height:7px;background:var(--saff);border:2px solid var(--ink);border-radius:6px;margin-top:10px}
 main{counter-reset:s}
