@@ -102,17 +102,11 @@ footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-s
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .hero h1 {  font-family: 'Kapakana', cursive;font-weight: 400;  font-style: normal;  font-size: clamp(4.5rem, 12vw, 9rem);  line-height: 1.1;  letter-spacing: 0;  white-space: nowrap;}
 /* Family reading mode */
-body.family-mode main > #family-view ~ * {
-  display: none !important;
-}
-
 body.family-mode main > section:not(.hero):not(#family-view),
-body.family-mode main > footer,
 body.family-mode #float,
 body.family-mode .pol {
   display: none !important;
 }
-
 body.family-mode #family-view {
   display: block !important;
 }
@@ -262,7 +256,7 @@ body.family-mode #family-view {
 
 <section class="reveal"><h2>Familia</h2>
  <div class="grid">
-  <div class="card"><h3>Mummy</h3><p>Proprietor at Preety Salon. Let's just say she's more excited about this next chapter in my life! She's eagerly waiting to welcome a daughter into the family, and I have a feeling I'll soon have some competition for her attention.</p></div>
+  <div class="card"><h3>Mummy</h3><p>Proprietor at Preety Salon. Let's just say she's most excited about this next chapter in my life! Also eagerly waiting to welcome a daughter into the family.</p></div>
   <div class="card"><h3>Daddy</h3><p>Chartered Accountant | Independent Practitioner. My go-to advisor for big decisions.</p></div>
   <div class="card"><h3>Brother</h3><p>Currently pursuing a Master's in Cyber Security at Deakin University, GIFT City Campus with a serious weakness for good food!</p>
  </div>
@@ -382,10 +376,10 @@ body.family-mode #family-view {
 </style>
 <footer>
   <span class="family-closing">
-    With respect and warm regards, Ansh. &mdash; Ansh
+    With respect and warm regards &mdash; Ansh
   </span>
   <span class="personal-closing">
-    Thanks for your time! Hoping to talk soon. &mdash; Ansh
+    Thanks for your time! Hoping to talk soon &mdash; Ansh
   </span>
 </footer>
 </main>
@@ -454,9 +448,51 @@ $$('#tl button').forEach(b=>b.onclick=()=>tl(+b.dataset.i));tl(0);
 // datenights
 const gt=$('#gtxt');$$('.datenight').forEach(b=>b.onclick=()=>{$$('.datenight').forEach(x=>x.classList.remove('on'));b.classList.add('on');gt.textContent=b.dataset.t});
 $('#gpick').onclick=()=>{const a=$$('.datenight');a[Math.floor(Math.random()*a.length)].click()};
+
 // compatibility
-$('#cc').onclick=()=>{const s=["Comparing traits...","Testing spontaneous-trip readiness...","Predicting who falls asleep during movies...","Assessing dessert-sharing willingness...","Task Completed!"];let i=0;const t=$('#cct'),b=$('#ccbar');$('#cc').disabled=true;t.textContent=s[0];b.style.width='10%';
- const iv=setInterval(()=>{i++;b.style.width=Math.min(25*(i+1),100)+'%';if(i<s.length-1)t.textContent=s[i];else{clearInterval(iv);t.innerHTML="Enough reading about me - <b>Some things are better discovered over coffee than through a screen</b>. &#10084;";$('#cc').disabled=false;$('#cc').textContent='Recalculate?'}},900)};
+let ccRuns = 0;
+
+const ccMessages = [
+  "Enough reading about me - <b>Some things are better discovered over chai/coffee than through a screen</b>. &#10084;",
+  "The algorithm does not lie... <b>Looks like we should meet over chai/coffee!</b> &#10084;",
+  "Results are inconclusive. <b>Further testing required — preferably in person!</b> &#128522;",
+  "Compatibility looks promising. <b>Shall we put it to the real-world test?</b> &#10084;",
+  "Well, the numbers look good. <b>Now let's see if the chemistry agrees!</b> &#10084;"
+];
+
+$('#cc').onclick = () => {
+  const s = [
+    "Comparing traits...",
+    "Testing spontaneous-trip readiness...",
+    "Predicting who falls asleep during movies...",
+    "Assessing dessert-sharing willingness...",
+    "Task Completed!"
+  ];
+
+  let i = 0;
+  const t = $('#cct'), b = $('#ccbar');
+  $('#cc').disabled = true;
+  t.textContent = s[0];
+  b.style.width = '10%';
+
+  const iv = setInterval(() => {
+    i++;
+    b.style.width = Math.min(25 * (i + 1), 100) + '%';
+
+    if (i < s.length - 1) {
+      t.textContent = s[i];
+    } else {
+      clearInterval(iv);
+
+      t.innerHTML = ccMessages[ccRuns % ccMessages.length];
+      ccRuns++;
+
+      $('#cc').disabled = false;
+      $('#cc').textContent = 'Recalculate?';
+    }
+  }, 900);
+};
+
 // form
 addEventListener('load',layout);layout();
 </script></body></html>
