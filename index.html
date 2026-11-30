@@ -98,29 +98,58 @@ footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-s
 #lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:1.6rem;cursor:pointer}
 #lb .x{top:14px;right:14px}#lb .p{left:10px;top:50%}#lb .n{right:10px;top:50%}
 #lb small{color:#bbb;margin-top:10px}
-@media(max-width:720px){body{font-size:16px}.week{gap:4px}.day b{font-size:.78rem}.mini{margin:6px 3px 4px}.btn{padding:10px 16px}}
+@media(max-width:720px){
+  body{
+    font-size:16px;
+    background-attachment:scroll;
+  }
+  .week{gap:4px}
+  .day b{font-size:.78rem}
+  .mini{margin:6px 3px 4px}
+  .btn{padding:10px 16px}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .hero h1 {  font-family: 'Kapakana', cursive;font-weight: 400;  font-style: normal;  font-size: clamp(4.5rem, 12vw, 9rem);  line-height: 1.1;  letter-spacing: 0;  white-space: nowrap;}
+
 /* Family reading mode */
 body.family-mode main > section:not(.hero):not(#family-view),
 body.family-mode #float,
 body.family-mode .pol {
   display: none !important;
 }
+
+/* Keep Family Biodata visible */
 body.family-mode #family-view {
   display: block !important;
+  padding-top: 10px !important;
+  padding-bottom: 0 !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Compact hero */
+body.family-mode .hero {
+  min-height: 0 !important;
+  height: auto !important;
+  padding-top: 20px !important;
+  padding-bottom: 0 !important;
 }
 
 /* Hide scroll prompt */
 body.family-mode .hero .cue {
   display: none !important;
 }
-/* Keep Family Biodata visible */
-body.family-mode #family-view {
-  display: block !important;
+
+/* Remove Family View bottom spacing */
+body.family-mode main {
+  padding-bottom: 0 !important;
 }
 
-/* Remove underlines from biodata buttons */
+body.family-mode footer {
+  padding-top: 10px !important;
+}
+
+/* PDF buttons */
 #family-view .pdf-actions a,
 #family-view .pdf-actions a:hover,
 #family-view .pdf-actions a:focus,
@@ -133,7 +162,8 @@ body.family-mode #family-view {
   gap: 16px;
   flex-wrap: wrap;
 }
-/* Different closing lines for each reader */
+
+/* Different closing lines */
 .family-closing {
   display: none;
 }
@@ -145,24 +175,7 @@ body.family-mode .family-closing {
 body.family-mode .personal-closing {
   display: none;
 }
-/* Compact hero in Family View */
-body.family-mode .hero {
-  min-height: auto;
-  padding-top: 35px;
-  padding-bottom: 25px;
-}
-/* Remove the forced screen height in Family View */
-body.family-mode .hero {
-  min-height: 0 !important;
-  height: auto !important;
-  padding-top: 20px !important;
-  padding-bottom: 0 !important;
-}
 
-body.family-mode #family-view {
-  padding-top: 10px !important;
-  margin-top: 0 !important;
-}
 /* Hero text spacing */
 .greet {
   margin-bottom: 1em;
@@ -171,6 +184,7 @@ body.family-mode #family-view {
 .hero h1 {
   margin-bottom: 0.1em;
 }
+
 </style></head><body>
 <div id="float" aria-hidden="false"></div>
 <div id="lb" role="dialog" aria-label="Photo viewer"><button class="x" aria-label="Close">&times;</button><button class="p" aria-label="Previous">&#8249;</button><img alt="Ansh"><button class="n" aria-label="Next">&#8250;</button><small id="lbc"></small></div>
