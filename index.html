@@ -2,28 +2,22 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F9F3E8">
 <title>Ansh Rajpara</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Caveat:wght@600;700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Kapakana:wght@300..400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Caveat:wght@600;700&family=Figtree:wght@400;500;700&family=Kapakana:wght@300..400&display=swap" rel="stylesheet">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <style>
-:root{--paper:#F7F0E3;--card:#FFFDF8;--ink:#1B2A41;--muted:#5C6678;--saff:#D9A6AC;--maple:#873C50;--sky:#CFE3EA;--sage:#CFE5D3}
+:root{--card:#FFFDF8;--ink:#1B2A41;--muted:#5C6678;--saff:#D9A6AC;--maple:#873C50;--sky:#CFE3EA;--sage:#CFE5D3}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);font-family:'Figtree',system-ui,sans-serif;line-height:1.65;font-size:17px;position:relative;overflow-x:hidden; 
-background-color: #FFFEFC;
+body{margin:0;color:var(--ink);font-family:'Figtree',system-ui,sans-serif;line-height:1.65;font-size:17px;position:relative;overflow-x:hidden;
+background-color:#FFFEFC;
 background-image:
-  radial-gradient(ellipse at 5% 0%, rgba(226, 198, 143, 0.42), transparent 42%),
-  radial-gradient(ellipse at 100% 100%, rgba(220, 190, 137, 0.40), transparent 42%),
-  linear-gradient(155deg,
-    #FFFFFF 0%,
-    #F9F3E8 35%,
-    #EAD9B6 50%,
-    #FFFDF8 65%,
-    #F3E8D2 100%);
-background-attachment: fixed;}
+  radial-gradient(ellipse at 5% 0%, rgba(226,198,143,.42), transparent 42%),
+  radial-gradient(ellipse at 100% 100%, rgba(220,190,137,.40), transparent 42%),
+  linear-gradient(155deg,#FFFFFF 0%,#F9F3E8 35%,#EAD9B6 50%,#FFFDF8 65%,#F3E8D2 100%);
+background-attachment:fixed}
 h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1;margin:0 0 .4em;font-weight:800}
-.hero h1 .mark {  position: relative; display: inline-block; background: none;  padding: 0 8px;}
-.hero h1 .mark::after { content: "";  position: absolute;  left: 8px;  right: 8px;  bottom: 0.3em;  height: 5px;  background: #B46B75;  z-index: -1;}
 h2{font-size:clamp(1.8rem,5vw,2.5rem);letter-spacing:-.02em}
 h2::after{content:"";display:block;width:64px;height:7px;background:var(--saff);border:2px solid var(--ink);border-radius:6px;margin-top:10px}
 h3{font-size:1.2rem}p{margin:0 0 .9em}
@@ -32,11 +26,18 @@ section{padding:64px 0 8px}
 .reveal{opacity:0;transform:translateY(24px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
 .hand{font-family:'Caveat',cursive;font-weight:700}
 .card{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:18px 20px;box-shadow:5px 5px 0 var(--ink)}
-.btn{background:var(--saff);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:11px 22px;font:inherit;font-weight:700;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:.12s}
+.btn{display:inline-block;background:var(--saff);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:11px 22px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:.12s}
 .btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--ink)}.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
 .btn.alt{background:var(--sky)}.btn:disabled{opacity:.6;cursor:wait}
+.btn.sm{padding:7px 14px;font-size:.92rem;box-shadow:3px 3px 0 var(--ink)}
+:focus-visible{outline:3px solid var(--maple);outline-offset:2px}
+
+/* Hero */
 .hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;padding-top:40px}
-.greet{font-family:'Caveat',cursive;font-weight:700;font-size:3.3rem;color:var(--maple);height:3rem;transition:opacity .4s;transform:rotate(-2deg)}
+.greet{font-family:'Caveat',cursive;font-weight:700;font-size:clamp(2.3rem,9vw,3.3rem);color:var(--maple);min-height:3.4rem;margin-bottom:1em;transition:opacity .4s;transform:rotate(-2deg)}
+.hero h1{font-family:'Kapakana',cursive;font-weight:400;font-style:normal;font-size:clamp(3.4rem,13vw,9rem);line-height:1.1;letter-spacing:0;white-space:nowrap;margin-bottom:.1em}
+.hero h1 .mark{position:relative;display:inline-block;padding:0 8px}
+.hero h1 .mark::after{content:"";position:absolute;left:8px;right:8px;bottom:.3em;height:5px;background:#B46B75;z-index:-1}
 .sub{font-size:1.2rem;color:var(--muted);max-width:560px}
 .toggle{display:inline-flex;border:2px solid var(--ink);border-radius:12px;overflow:hidden;margin:12px 0;align-self:flex-start;box-shadow:4px 4px 0 var(--ink)}
 .toggle button{border:0;background:var(--card);padding:10px 16px;font:inherit;font-size:.95rem;cursor:pointer;color:var(--ink);font-weight:500}
@@ -44,6 +45,8 @@ section{padding:64px 0 8px}
 .note{background:var(--sage);border:2px dashed var(--ink);padding:14px 18px;border-radius:12px;max-width:620px}
 .cue{margin-top:30px;font-family:'Caveat',cursive;font-size:1.5rem;animation:bob 2s infinite}
 @keyframes bob{50%{transform:translateY(7px)}}
+
+/* Cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
 .fact{cursor:pointer;min-height:130px;position:relative;text-align:left;font:inherit;color:inherit;width:100%;transition:transform .15s}
 .fact:nth-child(odd){transform:rotate(-.8deg)}.fact:nth-child(even){transform:rotate(.8deg)}.fact:hover{transform:rotate(0) translateY(-3px)}
@@ -54,43 +57,37 @@ section{padding:64px 0 8px}
 .fact.flip .back{display:block}.fact.flip .front-hint{display:none}
 .front-hint{font-family:'Caveat',cursive;font-size:1.15rem;color:var(--muted)}
 .chips span{display:inline-block;background:var(--sky);border:1.5px solid var(--ink);padding:0 10px;border-radius:8px;margin:2px 4px 2px 0;font-size:.9rem;font-weight:500}
+
+/* Timeline */
 .tl{display:flex;gap:10px;margin:20px 0;flex-wrap:wrap}
 .tl button{flex:1;min-width:130px;background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:12px 8px;font:inherit;cursor:pointer;text-align:center;color:var(--ink);box-shadow:3px 3px 0 var(--ink);transition:.15s}
 .tl button b{display:block;font-family:'Bricolage Grotesque';font-weight:800}.tl button span{font-size:.82rem;color:var(--muted)}
 .tl button.on{background:var(--saff);transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}.tl button.on span{color:var(--ink)}
 #tlbox{min-height:110px}
-.bar{height:14px;background:var(--card);border:2px solid var(--ink);border-radius:9px;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,    #581F32 0%,    #873C50 50%,    #B46B75 100%);  transition:width 1s ease;}
-.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:16px 0}
-.day{background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:8px 2px 10px;font:inherit;cursor:pointer;text-align:center;box-shadow:3px 3px 0 var(--ink);transition:.15s;position:relative;color:var(--ink)}
-.day b{font-family:'Bricolage Grotesque';display:block;font-size:.95rem}
-.day.on{background:var(--saff);transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
-.mini{display:flex;flex-direction:column;gap:3px;margin:6px 8px 4px}.mini i{height:6px;border-radius:3px;border:1px solid var(--ink)}
-.tick{font-family:'Caveat';font-size:1.5rem;line-height:1;color:var(--maple);height:1.3rem;opacity:0;transform:scale(.3) rotate(-30deg);transition:.35s}.day.done .tick{opacity:1;transform:none}
-.c-work{background:var(--ink)}.c-coffee{background:#B07A4F}.c-gym{background:var(--maple)}.c-read{background:#5B8FB9}.c-trip{background:var(--saff)}.c-social{background:#E58FA6}.c-chores{background:#9AA5B5}.c-prep{background:#7FB88F}
-.blk{display:flex;gap:14px;align-items:center;padding:9px 0;border-bottom:2px dotted #CFC3A9}.blk:last-child{border:0}
-.blk .dot{width:16px;height:16px;border-radius:50%;border:2px solid var(--ink);flex:none}
-.blk small{display:block;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+.bar{height:14px;background:var(--card);border:2px solid var(--ink);border-radius:9px;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#581F32 0%,#873C50 50%,#B46B75 100%);transition:width 1s ease}
+
+/* Date ideas */
 .datenights{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
 .datenight{background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:16px;text-align:center;cursor:pointer;transition:.15s;font:inherit;color:inherit;font-weight:700;box-shadow:4px 4px 0 var(--ink)}
 .datenight:hover{transform:rotate(-2deg) translateY(-3px)}.datenight.on{background:var(--saff)}
 .datenight span{font-size:2rem;display:block}
-.ringwrap{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-.ring{position:relative;width:170px;height:170px}.ring svg{transform:rotate(-90deg)}
-.ring div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Bricolage Grotesque';font-weight:800;font-size:1.7rem}
-.ring small{font-family:'Figtree';font-weight:400;font-size:.75rem;color:var(--muted)}
-input[type=range]{width:100%;accent-color:var(--maple)}
-.route{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px}.route em{font-style:normal;background:var(--sky);border:1.5px solid var(--ink);padding:2px 12px;border-radius:8px;font-size:.88rem;font-weight:500;animation:glow 3s infinite}
-.route em:nth-child(3){animation-delay:1s}.route em:nth-child(5){animation-delay:2s}
-@keyframes glow{50%{background:var(--saff)}}
-form{display:grid;gap:14px}label{font-weight:700;font-size:.92rem}
-input,textarea{width:100%;padding:12px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff;font:inherit;color:var(--ink)}
-input:focus,textarea:focus{outline:3px solid var(--saff)}textarea{min-height:110px;resize:vertical}
-.msg{padding:12px 16px;border-radius:10px;display:none;border:2px solid var(--ink)}.msg.ok{display:block;background:var(--sage)}.msg.err{display:block;background:#F6C9C3}
-footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-size:1.8rem}
-.hp{position:absolute;left:-9999px}
+
+/* Contact */
+.contact-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:20px}
+.contact-card{padding:0}
+.reveal-btn{display:block;width:100%;background:none;border:0;border-radius:12px;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:18px 20px}
+.contact-icon{display:block;font-size:1.8rem;line-height:1.2}
+.contact-title{display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.2rem;margin:2px 0}
+.contact-text{display:block;color:var(--muted)}
+.contact-actions{display:flex;gap:10px;flex-wrap:wrap;padding:0 20px 18px}
+[hidden]{display:none!important}
+
+/* Photos */
 #float{position:absolute;inset:0;pointer-events:none;z-index:2;overflow:hidden}
 .pol{margin:0;background:#fff;padding:8px 8px 22px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);cursor:zoom-in;position:absolute;pointer-events:auto;transition:filter .2s;will-change:transform;border-radius:4px}
-.pol img{display:block;width:100%;height:auto}.pol::before{content:"";position:absolute;top:-11px;left:50%;width:56px;height:20px;margin-left:-28px;background:var(--saff);opacity:.9;border:1.5px solid var(--ink);transform:rotate(-3deg)}
+.pol img{display:block;width:100%;height:auto}
+.pol::before{content:"";position:absolute;top:-11px;left:50%;width:56px;height:20px;margin-left:-28px;background:var(--saff);opacity:.9;border:1.5px solid var(--ink);transform:rotate(-3deg)}
 .pol:hover{filter:brightness(1.04)}
 .spacer{display:flex;padding:26px 6px 6px}.spacer .pol{position:relative}
 #lb{position:fixed;inset:0;background:rgba(8,9,14,.96);z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
@@ -98,86 +95,32 @@ footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-s
 #lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:1.6rem;cursor:pointer}
 #lb .x{top:14px;right:14px}#lb .p{left:10px;top:50%}#lb .n{right:10px;top:50%}
 #lb small{color:#bbb;margin-top:10px}
-@media(max-width:720px){body{font-size:16px}.week{gap:4px}.day b{font-size:.78rem}.mini{margin:6px 3px 4px}.btn{padding:10px 16px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.hero h1 {  font-family: 'Kapakana', cursive;font-weight: 400;  font-style: normal;  font-size: clamp(4.5rem, 12vw, 9rem);  line-height: 1.1;  letter-spacing: 0;  white-space: nowrap;}
+
+footer{text-align:center;padding:50px 0 10px;font-family:'Caveat',cursive;font-size:1.8rem}
+
 /* Family reading mode */
+#family-view{display:none}
+.pdf-actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}
+.family-closing{display:none}
+body.family-mode #family-view{display:block;padding-top:10px}
 body.family-mode main > section:not(.hero):not(#family-view),
 body.family-mode #float,
-body.family-mode .pol {
-  display: none !important;
-}
-body.family-mode #family-view {
-  display: block !important;
-}
+body.family-mode .pol,
+body.family-mode .spacer{display:none!important}
+body.family-mode .hero{min-height:0;padding:20px 0 0}
+body.family-mode .hero .cue{display:none}
+body.family-mode .family-closing{display:inline}
+body.family-mode .personal-closing{display:none}
 
-/* Hide scroll prompt */
-body.family-mode .hero .cue {
-  display: none !important;
-}
-/* Keep Family Biodata visible */
-body.family-mode #family-view {
-  display: block !important;
-}
-
-/* Remove underlines from biodata buttons */
-#family-view .pdf-actions a,
-#family-view .pdf-actions a:hover,
-#family-view .pdf-actions a:focus,
-#family-view .pdf-actions a:visited {
-  text-decoration: none !important;
-}
-
-#family-view .pdf-actions {
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-/* Different closing lines for each reader */
-.family-closing {
-  display: none;
-}
-
-body.family-mode .family-closing {
-  display: inline;
-}
-
-body.family-mode .personal-closing {
-  display: none;
-}
-/* Compact hero in Family View */
-body.family-mode .hero {
-  min-height: auto;
-  padding-top: 35px;
-  padding-bottom: 25px;
-}
-/* Remove the forced screen height in Family View */
-body.family-mode .hero {
-  min-height: 0 !important;
-  height: auto !important;
-  padding-top: 20px !important;
-  padding-bottom: 0 !important;
-}
-
-body.family-mode #family-view {
-  padding-top: 10px !important;
-  margin-top: 0 !important;
-}
-/* Hero text spacing */
-.greet {
-  margin-bottom: 1em;
-}
-
-.hero h1 {
-  margin-bottom: 0.1em;
-}
+@media(max-width:720px){body{font-size:16px}.btn{padding:10px 16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
-<div id="float" aria-hidden="false"></div>
+<div id="float"></div>
 <div id="lb" role="dialog" aria-label="Photo viewer"><button class="x" aria-label="Close">&times;</button><button class="p" aria-label="Previous">&#8249;</button><img alt="Ansh"><button class="n" aria-label="Next">&#8250;</button><small id="lbc"></small></div>
 <main>
 <section class="hero">
- <div class="greet" id="greet">Hi there!</div>
-<h1><span class="mark">Ansh Rajpara</span></h1>
+ <div class="greet" id="greet" aria-live="off">Hi there!</div>
+ <h1><span class="mark">Ansh Rajpara</span></h1>
  <p class="sub">A little about me, a lot less boring than a biodata!</p>
  <div class="toggle" role="group" aria-label="Reader"><button class="on" data-k="fam">For Your Family</button><button data-k="her">For You</button></div>
  <div class="note" id="aud"></div>
@@ -185,34 +128,25 @@ body.family-mode #family-view {
 </section>
 
 <section id="family-view" aria-label="Family biodata">
-  <div class="family-heading">
-    <h2>My Biodata</h2>
-    <p>A formal introduction for you and your family.</p>
-  </div>
-
+  <h2>My Biodata</h2>
+  <p>A formal introduction for you and your family.</p>
   <div class="pdf-actions">
-    <a class="btn" href="documents/Ansh%20Rajpara.pdf"
-       target="_blank" rel="noopener">
-      Open Biodata
-    </a>
-
-    <a class="btn alt" href="documents/Ansh%20Rajpara.pdf" download>
-      Download Biodata
-    </a>
+    <a class="btn" href="documents/Ansh%20Rajpara.pdf" target="_blank" rel="noopener">Open Biodata</a>
+    <a class="btn alt" href="documents/Ansh%20Rajpara.pdf" download>Download Biodata</a>
   </div>
 </section>
 
-<section class="reveal"><h2>Key Details</h2><p class="hand" style="font-size:1.35rem;color:var(--muted)">Click any card, each has a small footnote.</p>
+<section class="reveal"><h2>Key Details</h2><p class="hand" style="font-size:1.35rem;color:var(--muted)">Tap any card, each has a small footnote.</p>
  <div class="grid">
-  <button class="card fact"><small>Date of birth</small><b>March 30, 1998</b><span class="front-hint">tap here</span><span class="back">Just in time for year-end closing. Accounting was destiny</span></button>
-  <button class="card fact"><small>Languages</small><b class="chips"><span>English</span><span>Gujarati</span><span>Hindi</span></b><span class="front-hint">tap here</span><span class="back">Fluent in 3 languages, provided nobody asks me to count past 30 in Hindi or Gujarati.</span></button>
-  <button class="card fact"><small>Birthplace</small><b>Ahmedabad, India</b><span class="front-hint">tap here</span><span class="back">Only lived here for 7 years. Still claiming the Amdavadi tag.</span></button>
-  <button class="card fact"><small>Grew up in</small><b>Surat, India</b><span class="front-hint">tap here</span><span class="back">That's my family headquarters and where my childhood and upbringing happened.</span></button>
-  <button class="card fact"><small>Current Residence</small><b>London, Ontario</b><span class="front-hint">tap here</span><span class="back">A home away from home since 2019.</span></button>
-  <button class="card fact"><small>Status in Canada</small><b>Permanent Resident</b><span class="front-hint">tap here</span><span class="back">One application, countless plot twists, and a whole lot of patience.</span></button>
-  <button class="card fact"><small>Blood Group</small><b>B+</b><span class="front-hint">tap here</span><span class="back">Also my life motto.</span></button> 
-  <button class="card fact"><small>Height</small><b>6'1"</b><span class="front-hint">tap here</span><span class="back">Aisle seat? Non-negotiable.</span></button>
-  <button class="card fact"><small>Religion/Caste</small><b>Hindu/Leva Patel</b><span class="front-hint">tap here</span><span class="back">Garba skills: Beginner. Looking for a patient instructor.</span></button>
+  <button class="card fact" aria-expanded="false"><small>Date of birth</small><b>March 30, 1998</b><span class="front-hint">tap here</span><span class="back">Just in time for year-end closing. Accounting was destiny.</span></button>
+  <button class="card fact" aria-expanded="false"><small>Languages</small><b class="chips"><span>English</span><span>Gujarati</span><span>Hindi</span></b><span class="front-hint">tap here</span><span class="back">Fluent in 3 languages, provided nobody asks me to count past 30 in Hindi or Gujarati.</span></button>
+  <button class="card fact" aria-expanded="false"><small>Birthplace</small><b>Ahmedabad, India</b><span class="front-hint">tap here</span><span class="back">Only lived here for 7 years. Still claiming the Amdavadi tag.</span></button>
+  <button class="card fact" aria-expanded="false"><small>Grew up in</small><b>Surat, India</b><span class="front-hint">tap here</span><span class="back">That's my family headquarters and where my childhood and upbringing happened.</span></button>
+  <button class="card fact" aria-expanded="false"><small>Current Residence</small><b>London, Ontario</b><span class="front-hint">tap here</span><span class="back">A home away from home since 2019.</span></button>
+  <button class="card fact" aria-expanded="false"><small>Status in Canada</small><b>Permanent Resident</b><span class="front-hint">tap here</span><span class="back">One application, countless plot twists, and a whole lot of patience.</span></button>
+  <button class="card fact" aria-expanded="false"><small>Blood Group</small><b>B+</b><span class="front-hint">tap here</span><span class="back">Also my life motto.</span></button>
+  <button class="card fact" aria-expanded="false"><small>Height</small><b>6'1"</b><span class="front-hint">tap here</span><span class="back">Aisle seat? Non-negotiable.</span></button>
+  <button class="card fact" aria-expanded="false"><small>Religion/Caste</small><b>Hindu/Leva Patel</b><span class="front-hint">tap here</span><span class="back">Garba skills: Beginner. Looking for a patient instructor.</span></button>
  </div>
 </section>
 
@@ -224,22 +158,22 @@ body.family-mode #family-view {
   <button data-i="3"><b>Canada Life</b><span>2023-24</span></button>
   <button data-i="4"><b>Currently</b><span>2025-</span></button>
  </div>
- <div class="card" id="tlbox"></div>
+ <div class="card" id="tlbox" aria-live="polite"></div>
  <div class="bar"><i id="tlbar"></i></div>
 </section>
 
-<section class="reveal"><h2>Pre planned week—lol no!</h2>
+<section class="reveal"><h2>Pre-planned week? Lol, no!</h2>
  <p>I'm a spontaneous person — I like having plans, just not necessarily knowing what they are in advance.</p>
  <p>Weekdays are usually 9 to 5 at work, with evenings reserved for meal prep, light chores, unwinding and, of course, you.</p>
  <p>Weekends? That's when things get interesting. Travel, catching up with friends, exploring new places, or simply seeing where the mood takes me. I like leaving room for a little spontaneity.</p>
- <p>Remember - Weekdays Have Rules. Weekends Don't!</p>
+ <p>Remember — Weekdays Have Rules. Weekends Don't!</p>
 </section>
 
 <section class="reveal"><h2>What I'm looking for!</h2>
  <div class="grid">
   <div class="card"><h3>Ambition &amp; Independence</h3><p>Someone who believes in my dreams as much as I believe in hers, where we inspire, support, and bring out the best in each other.</p></div>
   <div class="card"><h3>Kind-hearted &amp; Family-Oriented</h3><p>Someone whose kindness reflects in the way she treats others, who holds family close to her heart, and with whom I can turn a house into a home.</p></div>
-  <div class="card"><h3>Trust</h3><p>Trust above all. Knowing we can rely on each other, communicate openly, and stand by one another through every chapter of life. And last but not the least - Vibe match honi chaiye!</p></div>
+  <div class="card"><h3>Trust</h3><p>Trust above all. Knowing we can rely on each other, communicate openly, and stand by one another through every chapter of life. And last but not least — Vibe match honi chaiye!</p></div>
  </div>
 </section>
 
@@ -250,7 +184,7 @@ body.family-mode #family-view {
   <button class="datenight" data-t="Ice cream runs, coffee stops, and sweet little adventures."><span>&#127848;</span>Dessert Dates</button>
   <button class="datenight" data-t="Trying a new restaurant, exploring different cuisines, or finding our next favourite food spot."><span>&#129367;</span>Foodie Fridays</button>
  </div>
- <p class="card" id="gtxt" style="margin:18px 0 16px">Pick a date idea and see how our evening unfolds.</p>
+ <p class="card" id="gtxt" style="margin:18px 0 16px" aria-live="polite">Pick a date idea and see how our evening unfolds.</p>
  <button class="btn alt" id="gpick">Surprise me!</button>
 </section>
 
@@ -258,131 +192,54 @@ body.family-mode #family-view {
  <div class="grid">
   <div class="card"><h3>Mummy</h3><p>Proprietor at Preety Salon. Let's just say she's most excited about this next chapter in my life! Also eagerly waiting to welcome a daughter into the family.</p></div>
   <div class="card"><h3>Daddy</h3><p>Chartered Accountant | Independent Practitioner. My go-to advisor for big decisions.</p></div>
-  <div class="card"><h3>Brother</h3><p>Currently pursuing a Master's in Cyber Security at Deakin University, GIFT City Campus with a serious weakness for good food!</p>
+  <div class="card"><h3>Brother</h3><p>Currently pursuing a Master's in Cyber Security at Deakin University, GIFT City Campus with a serious weakness for good food!</p></div>
  </div>
 </section>
 
 <section class="reveal"><h2>Compatibility checker</h2>
  <div class="card"><p>Curious if we're a match? Hit the button for an unofficial, accurate compatibility report.</p>
   <button class="btn" id="cc">Run the numbers</button>
-  <div class="bar"><i id="ccbar"></i></div><p id="cct" style="margin-top:12px;font-weight:500"></p></div>
+  <div class="bar"><i id="ccbar"></i></div><p id="cct" style="margin-top:12px;font-weight:500" aria-live="polite"></p></div>
 </section>
 
-
-<section class="contact-section">
+<section class="reveal contact-section">
   <h2>Let's get in touch</h2>
   <p>Prefer talking first? I'm happy to start with a simple conversation.</p>
-
   <div class="contact-cards">
 
-    <div class="contact-card" onclick="toggleContact('phone')">
-      <span class="contact-icon">📱</span>
-      <h3>Phone / WhatsApp</h3>
-      <p id="phone-text">Click to reveal number</p>
-      <div id="phone-actions" hidden>
-        <a href="tel:+15199934446" onclick="event.stopPropagation()">Call</a>
-        <a href="https://wa.me/15199934446" target="_blank"
-           rel="noopener" onclick="event.stopPropagation()">WhatsApp</a>
+    <div class="card contact-card">
+      <button class="reveal-btn" data-k="phone" aria-expanded="false" aria-controls="phone-actions">
+        <span class="contact-icon" aria-hidden="true">&#128241;</span>
+        <span class="contact-title">Phone / WhatsApp</span>
+        <span class="contact-text" id="phone-text">Tap to reveal number</span>
+      </button>
+      <div class="contact-actions" id="phone-actions" hidden>
+        <a class="btn sm" id="phone-call" href="#">Call</a>
+        <a class="btn sm alt" id="phone-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </div>
 
-    <div class="contact-card" onclick="toggleContact('email')">
-      <span class="contact-icon">✉️</span>
-      <h3>Email</h3>
-      <p id="email-text">Click to reveal email</p>
-      <div id="email-actions" hidden>
-        <a href="mailto:arajpara7@gmail.com"
-           onclick="event.stopPropagation()">Send email</a>
-        <button onclick="event.stopPropagation(); copyEmail()">
-          Copy email
-        </button>
+    <div class="card contact-card">
+      <button class="reveal-btn" data-k="email" aria-expanded="false" aria-controls="email-actions">
+        <span class="contact-icon" aria-hidden="true">&#9993;&#65039;</span>
+        <span class="contact-title">Email</span>
+        <span class="contact-text" id="email-text">Tap to reveal email</span>
+      </button>
+      <div class="contact-actions" id="email-actions" hidden>
+        <a class="btn sm" id="email-send" href="#">Send email</a>
+        <button class="btn sm alt" id="email-copy" type="button">Copy email</button>
       </div>
     </div>
 
   </div>
 </section>
 
-<script>
-  function toggleContact(type) {
-    const text = document.getElementById(type + '-text');
-    const actions = document.getElementById(type + '-actions');
-
-    if (type === 'phone') {
-      text.textContent = '+1 519-993-4446';
-    } else {
-      text.textContent = 'arajpara7@gmail.com';
-    }
-
-    actions.hidden = !actions.hidden;
-  }
-
-  function copyEmail() {
-    navigator.clipboard.writeText('arajpara7@gmail.com')
-      .then(() => alert('Email address copied!'))
-      .catch(() => alert('Unable to copy. Please copy it manually.'));
-  }
-</script>
-
-<style>
-  .contact-section {
-    text-align: left;
-    padding: 50px 20px;
-  }
-
-  .contact-cards {
-    display: flex;
-    justify-content: flex-start;
-    flex-wrap: wrap;
-    gap: 20px;
-    margin-top: 30px;
-  }
-
-  .contact-card {
-    width: 250px;
-    padding: 25px;
-    background: #fff;
-    color: #222;
-    border: 1px solid #ddd;
-    border-radius: 16px;
-    cursor: pointer;
-    transition: transform 0.2s, box-shadow 0.2s;
-  }
-
-  .contact-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
-  }
-
-  .contact-icon {
-    font-size: 30px;
-  }
-
-  .contact-card a,
-  .contact-card button {
-    display: inline-block;
-    margin: 8px 5px;
-    padding: 9px 13px;
-    border-radius: 8px;
-    text-decoration: none;
-    border: 1px solid #ccc;
-    background: transparent;
-    color: inherit;
-    cursor: pointer;
-  }
-
-  [hidden] {
-    display: none !important;
-  }
-</style>
 <footer>
-  <span class="family-closing">
-    With respect and warm regards &mdash; Ansh
-  </span>
-  <span class="personal-closing">
-    Thanks for your time! Hoping to talk soon &mdash; Ansh
-  </span>
+  <span class="family-closing">With respect and warm regards &mdash; Ansh</span>
+  <span class="personal-closing">Thanks for your time! Hoping to talk soon &mdash; Ansh</span>
 </footer>
 </main>
+
 <script>
 const PHOTOS = [
   { s: "assets/images/Headshot.png", r: 0.922 },
@@ -394,114 +251,186 @@ const PHOTOS = [
   { s: "assets/images/Fam.jpg", r: 0.884 },
   { s: "assets/images/New York.jpg", r: 0.994 }
 ];
-const EMAIL="arajpara7@gmail.com";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-// photos
+
+// ---------- photos ----------
 const fl=$('#float'),secs=$$('main > section:not(#family-view)');
-const figs=PHOTOS.map((p,i)=>{const f=document.createElement('figure');f.className='pol';f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label','Open photo '+(i+1));f.innerHTML='<img alt="Photo Dump" loading="eager">';f.firstChild.src=p.s;f.dataset.i=i;f.style.setProperty('--rot',((i%2?1:-1)*(1.5+i%3))+'deg');f.onclick=()=>lb(i);f.onkeydown=e=>{if(e.key==='Enter')lb(i)};return f});
+const figs=PHOTOS.map((p,i)=>{
+  const f=document.createElement('figure');
+  f.className='pol';f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label','Open photo '+(i+1));
+  f.innerHTML='<img alt="Photo of Ansh" loading="lazy">';
+  f.firstChild.src=encodeURI(p.s);
+  f.dataset.i=i;
+  f.onclick=()=>openLb(i);
+  f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(i)}};
+  return f;
+});
 let wide=false,geo=[];
-function layout(){const cw=document.documentElement.clientWidth;wide=cw>=1180;$$('.spacer').forEach(s=>s.remove());geo=[];
- if(wide){const w=Math.min(250,(cw-800)/2-46);const lastBottom=[0,0];
-  figs.forEach((f,i)=>{const lane=i%2;fl.appendChild(f);const h=w*PHOTOS[i].r+30;let top=secs[Math.min(i,secs.length-1)].offsetTop+36;top=Math.max(top,lastBottom[lane]+80);lastBottom[lane]=top+h;
-   f.style.width=w+'px';f.style.top=top+'px';f.style.left=(lane?(cw+800)/2+22:(cw-800)/2-w-22)+'px';geo[i]={top,h,mid:top+h/2}});
-  fl.style.display='block';fl.style.height=Math.max(document.body.scrollHeight,lastBottom[0],lastBottom[1])+'px'}
- else{fl.style.display='none';const w=Math.min(0.46*cw,230);
-  figs.forEach((f,i)=>{const sp=document.createElement('div');sp.className='spacer';sp.style.justifyContent=i%2?'flex-end':'flex-start';f.style.width=w+'px';f.style.top='';f.style.left='';sp.appendChild(f);const s=secs[Math.min(i,secs.length-1)];s.insertAdjacentElement('afterend',sp)})}
- par()}
-let tick=false;function par(){tick=false;figs.forEach((f,i)=>{const r=(i%2?1:-1)*(1.5+i%3);let dy=0;if(wide&&geo[i]){dy=Math.max(-26,Math.min(26,(scrollY+innerHeight/2-geo[i].mid)*0.05))}f.style.transform=`translateY(${dy}px) rotate(${r}deg)`})}
-addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});
-let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(layout,150)});
-new ResizeObserver(()=>{clearTimeout(rz);rz=setTimeout(layout,120)}).observe($('main'));
-// lightbox
-let cur=0;const L=$('#lb');function lb(i){cur=(i+PHOTOS.length)%PHOTOS.length;L.querySelector('img').src=PHOTOS[cur].s;$('#lbc').textContent=(cur+1)+' / '+PHOTOS.length;L.classList.add('show');document.body.style.overflow='hidden'}
-function cl(){L.classList.remove('show');document.body.style.overflow=''}
-L.querySelector('.x').onclick=cl;L.querySelector('.p').onclick=e=>{e.stopPropagation();lb(cur-1)};L.querySelector('.n').onclick=e=>{e.stopPropagation();lb(cur+1)};L.onclick=e=>{if(e.target===L||e.target.tagName==='SMALL')cl()};
-addEventListener('keydown',e=>{if(!L.classList.contains('show'))return;if(e.key==='Escape')cl();if(e.key==='ArrowLeft')lb(cur-1);if(e.key==='ArrowRight')lb(cur+1)});
-// greeting
-const g=['Hi there!','Hello!','Hola!','Kem cho!','Jai shree krishna!'];let gi=0;setInterval(()=>{const e=$('#greet');e.style.opacity=0;setTimeout(()=>{gi=(gi+1)%5;e.textContent=g[gi];e.style.opacity=1},400)},2400);
-const A={her:"Let's be honest, reading PDFs can get a little boring. So I experimented, played around with a few ideas and created this little corner of the internet just for you. Take a look around!",fam:"Prefer the traditional format? View my biodata in its original PDF format."};
-function aud(k) {
-  $('#aud').textContent = A[k];
-
-  $$('.toggle button').forEach(b => {
-    b.classList.toggle('on', b.dataset.k === k);
-  });
-
-  document.body.classList.toggle('family-mode', k === 'fam');
-  const footer = document.querySelector('main > footer');
-if (footer) {
-  footer.querySelector('.family-closing').style.display = k === 'fam' ? 'inline' : 'none';
-  footer.querySelector('.personal-closing').style.display = k === 'fam' ? 'none' : 'inline';
-}
-  document.querySelectorAll('main > section').forEach(s => {
-  if (s.classList.contains('hero') || s.id === 'family-view') {
-    s.style.display = '';
-  } else {
-    s.style.display = k === 'fam' ? 'none' : '';
+function layout(){
+  const cw=document.documentElement.clientWidth;wide=cw>=1180;
+  $$('.spacer').forEach(s=>s.remove());geo=[];
+  if(wide){
+    const w=Math.min(250,(cw-800)/2-46);const lastBottom=[0,0];
+    figs.forEach((f,i)=>{
+      const lane=i%2;fl.appendChild(f);
+      const h=w*PHOTOS[i].r+30;
+      let top=secs[Math.min(i,secs.length-1)].offsetTop+36;
+      top=Math.max(top,lastBottom[lane]+80);lastBottom[lane]=top+h;
+      f.style.width=w+'px';f.style.top=top+'px';
+      f.style.left=(lane?(cw+800)/2+22:(cw-800)/2-w-22)+'px';
+      geo[i]={top,h,mid:top+h/2};
+    });
+    fl.style.display='block';
+    fl.style.height=Math.max(document.body.scrollHeight,lastBottom[0],lastBottom[1])+'px';
+  }else{
+    fl.style.display='none';const w=Math.min(0.46*cw,230);
+    figs.forEach((f,i)=>{
+      const sp=document.createElement('div');sp.className='spacer';
+      sp.style.justifyContent=i%2?'flex-end':'flex-start';
+      f.style.width=w+'px';f.style.top='';f.style.left='';
+      sp.appendChild(f);
+      secs[Math.min(i,secs.length-1)].insertAdjacentElement('afterend',sp);
+    });
   }
+  par();
+}
+let tick=false;
+function par(){
+  tick=false;
+  figs.forEach((f,i)=>{
+    const r=(i%2?1:-1)*(1.5+i%3);let dy=0;
+    if(wide&&geo[i]){dy=Math.max(-26,Math.min(26,(scrollY+innerHeight/2-geo[i].mid)*0.05))}
+    f.style.transform=`translateY(${dy}px) rotate(${r}deg)`;
+  });
+}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});
+let rz;
+addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(layout,150)});
+new ResizeObserver(()=>{clearTimeout(rz);rz=setTimeout(layout,120)}).observe($('main'));
+
+// ---------- lightbox ----------
+let cur=0;const L=$('#lb');
+function openLb(i){
+  cur=(i+PHOTOS.length)%PHOTOS.length;
+  const im=L.querySelector('img');im.src=encodeURI(PHOTOS[cur].s);im.alt='Photo '+(cur+1)+' of Ansh';
+  $('#lbc').textContent=(cur+1)+' / '+PHOTOS.length;
+  L.classList.add('show');document.body.style.overflow='hidden';
+  L.querySelector('.x').focus();
+}
+function closeLb(){L.classList.remove('show');document.body.style.overflow=''}
+L.querySelector('.x').onclick=closeLb;
+L.querySelector('.p').onclick=e=>{e.stopPropagation();openLb(cur-1)};
+L.querySelector('.n').onclick=e=>{e.stopPropagation();openLb(cur+1)};
+L.onclick=e=>{if(e.target===L||e.target.tagName==='SMALL')closeLb()};
+addEventListener('keydown',e=>{
+  if(!L.classList.contains('show'))return;
+  if(e.key==='Escape')closeLb();
+  if(e.key==='ArrowLeft')openLb(cur-1);
+  if(e.key==='ArrowRight')openLb(cur+1);
 });
 
-  $('#family-view').style.display = k === 'fam' ? 'block' : 'none';
+// ---------- greeting ----------
+const G=['Hi there!','Hello!','Hola!','Kem cho!','Jai shree krishna!'];let gi=0;
+setInterval(()=>{
+  const e=$('#greet');e.style.opacity=0;
+  setTimeout(()=>{gi=(gi+1)%G.length;e.textContent=G[gi];e.style.opacity=1},400);
+},2400);
 
-  $('.cue').style.display = k === 'fam' ? 'none' : '';
-
-  if (k === 'her') layout();
+// ---------- audience toggle (CSS handles what shows in family mode) ----------
+const A={
+  her:"Let's be honest, reading PDFs can get a little boring. So I experimented, played around with a few ideas and created this little corner of the internet just for you. Take a look around!",
+  fam:"Prefer the traditional format? View my biodata in its original PDF format."
+};
+function setAud(k){
+  $('#aud').textContent=A[k];
+  $$('.toggle button').forEach(b=>{const on=b.dataset.k===k;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+  document.body.classList.toggle('family-mode',k==='fam');
+  layout();
 }
-$$('.toggle button').forEach(b=>b.onclick=()=>aud(b.dataset.k));aud('fam');
-$$('.fact').forEach(c=>c.onclick=()=>c.classList.toggle('flip'));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.querySelector('#sl'))walk();if(e.target.querySelector('#planbtn'))plan()}}),{threshold:.15});$$('.reveal').forEach(s=>io.observe(s));
-// timeline
-const T=[["Post-Grad Certificate in Professional Accounting","First year in Canada: chasing dreams, and slowly figuring out what adulthood abroad actually meant."],["Post-Grad Certificate in Fraud Examination and Forensic Accounting","Two semesters, countless Zoom calls, and a college experience from behind a screen."],["Dreams do come true!","Landed at a Big4 as a Tax Compliance Specialist, working on Canadian corporate tax returns. Got to work on files for some pretty big names along the way."],["The second chapter","Worked behind the scenes on policy-level accounting, reconciliations and keeping the numbers in check."],["Career break","Working towards US CPA completion and planning to move back to London, Ontario, by March 2027."]];
-function tl(i){$$('#tl button').forEach((b,j)=>b.classList.toggle('on',j==i));$('#tlbox').innerHTML=`<h3>${T[i][0]}</h3><p style="margin:0">${T[i][1]}</p>`;$('#tlbar').style.width=((i+1)*20)+'%'}
-$$('#tl button').forEach(b=>b.onclick=()=>tl(+b.dataset.i));tl(0);
-// datenights
-const gt=$('#gtxt');$$('.datenight').forEach(b=>b.onclick=()=>{$$('.datenight').forEach(x=>x.classList.remove('on'));b.classList.add('on');gt.textContent=b.dataset.t});
+$$('.toggle button').forEach(b=>b.onclick=()=>setAud(b.dataset.k));
+// Tip: share the link as ?for=her to open straight into the personal version
+setAud(new URLSearchParams(location.search).get('for')==='her'?'her':'fam');
+
+// ---------- key detail cards ----------
+$$('.fact').forEach(c=>c.onclick=()=>{const on=c.classList.toggle('flip');c.setAttribute('aria-expanded',on)});
+
+// ---------- scroll reveal ----------
+const io=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.15});
+$$('.reveal').forEach(s=>io.observe(s));
+
+// ---------- timeline ----------
+const T=[
+ ["Post-Grad Certificate in Professional Accounting","First year in Canada: chasing dreams, and slowly figuring out what adulthood abroad actually meant."],
+ ["Post-Grad Certificate in Fraud Examination and Forensic Accounting","Two semesters, countless Zoom calls, and a college experience from behind a screen."],
+ ["Dreams do come true!","Landed at a Big4 as a Tax Compliance Specialist, working on Canadian corporate tax returns. Got to work on files for some pretty big names along the way."],
+ ["The second chapter","Worked behind the scenes on policy-level accounting, reconciliations and keeping the numbers in check."],
+ ["Career break","Working towards US CPA completion and planning to move back to London, Ontario, by March 2027."]
+];
+function showTl(i){
+  $$('#tl button').forEach((b,j)=>b.classList.toggle('on',j==i));
+  $('#tlbox').innerHTML=`<h3>${T[i][0]}</h3><p style="margin:0">${T[i][1]}</p>`;
+  $('#tlbar').style.width=((i+1)/T.length*100)+'%';
+}
+$$('#tl button').forEach(b=>b.onclick=()=>showTl(+b.dataset.i));showTl(0);
+
+// ---------- date ideas ----------
+const gt=$('#gtxt');
+$$('.datenight').forEach(b=>b.onclick=()=>{$$('.datenight').forEach(x=>x.classList.remove('on'));b.classList.add('on');gt.textContent=b.dataset.t});
 $('#gpick').onclick=()=>{const a=$$('.datenight');a[Math.floor(Math.random()*a.length)].click()};
 
-// compatibility
-let ccRuns = 0;
-
-const ccMessages = [
+// ---------- compatibility checker ----------
+let ccRuns=0;
+const ccMessages=[
   "Enough reading about me - <b>Some things are better discovered over chai/coffee than through a screen</b>. &#10084;",
   "The algorithm does not lie... <b>Looks like we should meet over chai/coffee!</b> &#10084;",
   "Results are inconclusive. <b>Further testing required — preferably in person!</b> &#128522;",
   "Compatibility looks promising. <b>Shall we put it to the real-world test?</b> &#10084;",
   "Well, the numbers look good. <b>Now let's see if the chemistry agrees!</b> &#10084;"
 ];
-
-$('#cc').onclick = () => {
-  const s = [
-    "Comparing traits...",
-    "Testing spontaneous-trip readiness...",
-    "Predicting who falls asleep during movies...",
-    "Assessing dessert-sharing willingness...",
-    "Task Completed!"
-  ];
-
-  let i = 0;
-  const t = $('#cct'), b = $('#ccbar');
-  $('#cc').disabled = true;
-  t.textContent = s[0];
-  b.style.width = '10%';
-
-  const iv = setInterval(() => {
+$('#cc').onclick=()=>{
+  const steps=["Comparing traits...","Testing spontaneous-trip readiness...","Predicting who falls asleep during movies...","Assessing dessert-sharing willingness..."];
+  const btn=$('#cc'),t=$('#cct'),b=$('#ccbar'),total=steps.length+1;
+  let i=0;
+  btn.disabled=true;t.textContent=steps[0];b.style.width=(100/total)+'%';
+  const iv=setInterval(()=>{
     i++;
-    b.style.width = Math.min(25 * (i + 1), 100) + '%';
-
-    if (i < s.length - 1) {
-      t.textContent = s[i];
-    } else {
+    b.style.width=Math.min(((i+1)/total)*100,100)+'%';
+    if(i<steps.length){t.textContent=steps[i]}
+    else{
       clearInterval(iv);
-
-      t.innerHTML = ccMessages[ccRuns % ccMessages.length];
-      ccRuns++;
-
-      $('#cc').disabled = false;
-      $('#cc').textContent = 'Recalculate?';
+      t.innerHTML=ccMessages[ccRuns++%ccMessages.length];
+      btn.disabled=false;btn.textContent='Recalculate?';
     }
-  }, 900);
+  },900);
 };
 
-// form
-addEventListener('load',layout);layout();
+// ---------- contact (details assembled on click, not sitting in the HTML) ----------
+const EMAIL=['arajpara7','gmail.com'].join('@');
+const PHONE_DIGITS=['1','519','993','4446'].join('');
+const PHONE_SHOW='+1 519-993-4446';
+$$('.reveal-btn').forEach(btn=>btn.onclick=()=>{
+  const k=btn.dataset.k,box=$('#'+k+'-actions'),txt=$('#'+k+'-text');
+  const opening=box.hidden;
+  if(opening){
+    if(k==='phone'){
+      txt.textContent=PHONE_SHOW;
+      $('#phone-call').href='tel:+'+PHONE_DIGITS;
+      $('#phone-wa').href='https://wa.me/'+PHONE_DIGITS;
+    }else{
+      txt.textContent=EMAIL;
+      $('#email-send').href='mailto:'+EMAIL;
+    }
+  }else{
+    txt.textContent=k==='phone'?'Tap to reveal number':'Tap to reveal email';
+  }
+  box.hidden=!opening;btn.setAttribute('aria-expanded',opening);
+});
+$('#email-copy').onclick=async e=>{
+  const b=e.currentTarget;
+  try{await navigator.clipboard.writeText(EMAIL);b.textContent='Copied ✓'}
+  catch(_){b.textContent='Copy it from above'}
+  setTimeout(()=>{b.textContent='Copy email'},2000);
+};
+
+addEventListener('load',layout);
 </script></body></html>
