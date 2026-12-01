@@ -352,6 +352,13 @@ $$('.toggle button').forEach(b=>b.onclick=()=>setAud(b.dataset.k));
 // Tip: share the link as ?for=her to open straight into the personal version
 setAud(new URLSearchParams(location.search).get('for')==='her'?'her':'fam');
 
+// ---------- PDF cache busting ----------
+document.querySelectorAll('.pdf-actions a').forEach(link => {
+  const url = new URL(link.href);
+  url.searchParams.set('v', Date.now());
+  link.href = url.toString();
+});
+
 // ---------- key detail cards ----------
 $$('.fact').forEach(c=>c.onclick=()=>{const on=c.classList.toggle('flip');c.setAttribute('aria-expanded',on)});
 
