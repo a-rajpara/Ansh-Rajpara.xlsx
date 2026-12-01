@@ -391,13 +391,14 @@ const PHOTOS = [
   { s: "assets/images/Half 2.JPG", r: 1.5 },
   { s: "assets/images/Seating.JPG", r: 1.5 },
   { s: "assets/images/Nova Scotia.jpg", r: 1.333 },
+  { s: "assets/images/Fam.jpg", r: 0.884 },
   { s: "assets/images/New York.jpg", r: 0.994 }
 ];
 const EMAIL="arajpara7@gmail.com";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 // photos
 const fl=$('#float'),secs=$$('main > section:not(#family-view)');
-const figs=PHOTOS.map((p,i)=>{const f=document.createElement('figure');f.className='pol';f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label','Open photo '+(i+1));f.innerHTML='<img alt="Photo of Ansh" loading="eager">';f.firstChild.src=p.s;f.dataset.i=i;f.style.setProperty('--rot',((i%2?1:-1)*(1.5+i%3))+'deg');f.onclick=()=>lb(i);f.onkeydown=e=>{if(e.key==='Enter')lb(i)};return f});
+const figs=PHOTOS.map((p,i)=>{const f=document.createElement('figure');f.className='pol';f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label','Open photo '+(i+1));f.innerHTML='<img alt="Photo Dump" loading="eager">';f.firstChild.src=p.s;f.dataset.i=i;f.style.setProperty('--rot',((i%2?1:-1)*(1.5+i%3))+'deg');f.onclick=()=>lb(i);f.onkeydown=e=>{if(e.key==='Enter')lb(i)};return f});
 let wide=false,geo=[];
 function layout(){const cw=document.documentElement.clientWidth;wide=cw>=1180;$$('.spacer').forEach(s=>s.remove());geo=[];
  if(wide){const w=Math.min(250,(cw-800)/2-46);const lastBottom=[0,0];
